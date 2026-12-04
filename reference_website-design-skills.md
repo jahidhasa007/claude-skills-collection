@@ -36,6 +36,7 @@ Always load these skills when the user starts a website design or build task. Re
 | `ui-ux-pro-max:ui-styling` | UI styling & theming |
 | `ui-ux-pro-max:brand` | Brand design |
 | `ui-ux-pro-max:banner-design` | Banner/hero design |
+| `unslop` | Strip AI-looking UI slop (glows, gradients, emoji labels) and give the screen its own character. Source: heydamir/unslop, copy in `skills/unslop/` |
 
 ## 2. Animation & Motion
 
