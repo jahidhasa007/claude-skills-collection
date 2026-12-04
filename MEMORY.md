@@ -7,6 +7,8 @@
 ## Feedback & Preferences
 - [Always Load Design Skills](feedback_always-load-design-skills.md) — Load all website design/build skills in every chat, not just one session
 - [Always Load AI Agent Skills](feedback_always-load-ai-agent-skills.md) — Load all AI agent building skills in every agent/autonomous system chat
+- [Push New Skills to GitHub](feedback_github-push-new-skills.md) — Ask to push new/updated skills to cheeryluxora-ui/claude-memory-skills repo
+- [Check Skills Before Projects](feedback_check-skills-before-project.md) — Check and load all relevant skills before starting any project
 
 ## Reference
 - [Website Design Skills Reference](reference_website-design-skills.md) — Complete list of 60+ skills for premium website design, animation, SEO, security, and full builds
