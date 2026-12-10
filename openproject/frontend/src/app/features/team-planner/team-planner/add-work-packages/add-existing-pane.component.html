@@ -1,0 +1,63 @@
+<spot-text-field
+  [ngModel]="searchString$ | async"
+  (ngModelChange)="searchString$.next($event)"
+  data-test-selector="op-add-existing-pane--search-input"
+  [placeholder]="text.placeholder"
+  >
+  <svg search-icon slot="before" size="small" />
+</spot-text-field>
+
+@let loading = isLoading$ | async;
+@let empty = !loading && (isEmpty$ | async);
+
+<div
+  role="status"
+  aria-live="polite"
+  class="op-add-existing-pane--status"
+  [class.op-add-existing-pane--empty-state]="empty"
+  [attr.data-test-selector]="empty ? 'op-add-existing-pane--empty-state' : null"
+  >
+  @if (empty) {
+    @if (noResultsFound$ | async; as state) {
+      <op-no-results
+        class="width-full"
+        [image]="state.showImage ? image.empty_state : undefined"
+        [imageSize]="160"
+        [title]="state.showImage ? text.title : state.text ?? ''"
+        [message]="state.showImage ? state.text : undefined"
+       />
+    }
+  }
+</div>
+
+@if (!loading) {
+  @if (!empty) {
+    <div
+      #container
+      class="op-add-existing-pane--results"
+      >
+      @for (wp of currentWorkPackages$ | async; track wp.href) {
+        <wp-single-card [workPackage]="wp"
+          [selectedWhenOpen]="true"
+          [showInfoButton]="true"
+          [disabledInfo]="showDisabledText(wp)"
+          [attr.data-drag-helper-id]="wp.id"
+          class="op-add-existing-pane--wp"
+          [attr.data-test-selector]="'op-add-existing-pane--wp-' + wp.id"
+          (stateLinkClicked)="openStateLink($event)"
+          (cardClicked)="workPackagesCalendar.onCardClicked($event)"
+          (cardDblClicked)="workPackagesCalendar.onCardDblClicked($event)"
+         />
+      }
+    </div>
+  }
+} @else {
+  <op-content-loader
+    class="op-add-existing-pane--loading"
+    viewBox="0 0 200 44"
+    >
+    <svg:rect x="0" y="0" width="50%" height="12" rx="1" />
+    <svg:rect x="0" y="16" width="100%" height="12" rx="1" />
+    <svg:rect x="0" y="32" width="100%" height="12" rx="1" />
+  </op-content-loader>
+}

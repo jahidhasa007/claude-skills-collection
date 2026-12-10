@@ -1,0 +1,6 @@
+@if ((tabInputs$ | async); as tabInputs) {
+  @if (tabInputs.workPackage && tabInputs.tab) {
+    <ng-container [ngComponentOutlet]="tabInputs.tab.component"
+      [ngComponentOutletInputs]="{ workPackage: tabInputs.workPackage }" />
+  }
+}

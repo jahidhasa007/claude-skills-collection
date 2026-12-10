@@ -1,0 +1,7 @@
+<%=
+  render Primer::Beta::Blankslate.new(border: true) do |blankslate|
+    blankslate.with_visual_icon(icon: :info)
+    blankslate.with_heading(tag: :h3).with_content("Nothing to display")
+    blankslate.with_description { "Either nothing has been created or everything is filtered out." }
+  end
+%>

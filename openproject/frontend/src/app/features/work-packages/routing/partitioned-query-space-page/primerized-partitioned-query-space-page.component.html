@@ -1,0 +1,49 @@
+<div class="work-packages-partitioned-query-space--container"
+  [ngClass]="currentPartition">
+  <op-breadcrumbs [items]="breadcrumbItems()"
+    [lastItemSection]="currentMenuSectionHeader()"
+   />
+  <div class="toolbar-container -editable">
+    <div class="toolbar">
+      <h2 class="toolbar-title--container">
+        <editable-toolbar-title [title]="selectedTitle"
+          [inFlight]="toolbarDisabled"
+          [showSaveCondition]="showToolbarSaveButton"
+          (onSave)="changeChangesFromTitle($event)"
+          (onEmptySubmit)="updateTitleName('')"
+          [editable]="titleEditingEnabled" />
+      </h2>
+      @if (showToolbar) {
+        <ul class="toolbar-items hide-when-print">
+          @for (definition of toolbarButtonComponents; track definition) {
+            @if (!definition.show || definition.show()) {
+              <li class="toolbar-item"
+                [ngClass]="definition.containerClasses">
+                <ng-container [ngComponentOutlet]="definition.component"
+                  [ngComponentOutletInputs]="definition.inputs"
+                  [ngComponentOutletInjector]="injector"
+                  [opDynamicOutputs]="definition.outputs" />
+              </li>
+            }
+          }
+        </ul>
+      }
+    </div>
+  </div>
+
+  <div class="work-packages-partitioned-query-space--filter-area">
+    @if (filterContainerDefinition) {
+      <ng-container [ngComponentOutlet]="filterContainerDefinition.component"
+        [ngComponentOutletInputs]="filterContainerDefinition.inputs"
+        [opDynamicOutputs]="filterContainerDefinition.outputs"
+        [ngComponentOutletInjector]="injector" />
+    }
+  </div>
+
+  <div class="work-packages-partitioned-page--content-container">
+    <div class="work-packages-partitioned-page--content-left loading-indicator--location"
+      data-indicator-name="table">
+      <ng-content />
+    </div>
+  </div>
+</div>

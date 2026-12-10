@@ -1,0 +1,5 @@
+#!/bin/bash -e
+
+SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
+
+OPENPROJECT_DISABLE__MIGRATIONS__CHECK=true bundle exec rails runner $SCRIPT_DIR/wait_for_db.rb

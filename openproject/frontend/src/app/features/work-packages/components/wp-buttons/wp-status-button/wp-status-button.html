@@ -1,0 +1,36 @@
+@if (status) {
+  <div
+    class="op-wp-status-button"
+    [ngClass]="{'op-wp-status-button_small' : small}"
+    data-test-selector="op-wp-status-button"
+    >
+    <op-action-menu
+      wpStatusDropdown
+      [wpStatusDropdown-workPackage]="workPackage"
+      [label]="text.status"
+      >
+      <button
+        primerButton
+        opActionMenuTrigger
+        [size]="small ? 'small' : 'medium'"
+        class="op-wp-status-button--button"
+        [ngClass]="statusHighlightClass"
+        [attr.aria-disabled]="!allowed || null"
+        title=""
+        opTooltip
+        [label]="text.status + ' ' + status.name"
+        [description]="disabledReason ?? undefined"
+        [tooltipWhenTruncated]="disabledReason ? undefined : statusText"
+        >
+        @if (isReadonly) {
+          <svg lock-icon leadingVisual [size]="small ? 'xsmall' : 'small'"></svg>
+        }
+        <span #statusText class="op-wp-status-button--text">
+          <span class="sr-only">{{ text.status }} </span>
+          <span [textContent]="status.name"></span>
+        </span>
+        <svg triangle-down-icon trailingAction [size]="small ? 'xsmall' : 'small'"></svg>
+      </button>
+    </op-action-menu>
+  </div>
+}
