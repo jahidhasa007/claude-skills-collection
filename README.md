@@ -28,6 +28,10 @@
 
 **22 open-source projects | 400+ AI skills | 85+ agents | 99 commands | 50+ design themes | 96,000+ files**
 
+<br/>
+
+**[Browse the Visual Showcase](https://claude.ai/artifact/JJ3A1Cus1GKkKTUgPgm57g)** — Interactive catalog with filters, agent lists, and project details
+
 </div>
 
 ---
