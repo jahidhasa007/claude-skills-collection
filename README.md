@@ -15,7 +15,7 @@
 
 <br/>
 
-[![GitHub stars](https://img.shields.io/github/stars/jahidhasa007/claude-skills-collection?style=for-the-badge&color=yellow)](https://github.com/jahidhasa007/claude-skills-collection/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/jahidhasa007/claude-skills-universe?style=for-the-badge&color=yellow)](https://github.com/jahidhasa007/claude-skills-universe/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![Made with](https://img.shields.io/badge/Curated_by-HeyShadow_(Xay)-purple?style=for-the-badge)](https://github.com/jahidhasa007)
 
@@ -30,7 +30,7 @@
 
 <br/>
 
-### [🌐 Browse the Interactive Visual Showcase →](https://jahidhasa007.github.io/claude-skills-collection/)
+### [🌐 Browse the Interactive Visual Showcase →](https://jahidhasa007.github.io/claude-skills-universe/)
 
 </div>
 
@@ -40,23 +40,23 @@
 
 <div align="center">
 
-<a href="https://jahidhasa007.github.io/claude-skills-collection/">
+<a href="https://jahidhasa007.github.io/claude-skills-universe/">
 <img src="docs/screenshots/hero.jpg" alt="Claude Skills Collection — Visual Showcase" width="100%"/>
 </a>
 
 <br/><br/>
 
-<a href="https://jahidhasa007.github.io/claude-skills-collection/">
+<a href="https://jahidhasa007.github.io/claude-skills-universe/">
 <img src="docs/screenshots/projects.jpg" alt="AI Agents & Skills — Project Cards" width="100%"/>
 </a>
 
 <br/><br/>
 
-<a href="https://jahidhasa007.github.io/claude-skills-collection/">
+<a href="https://jahidhasa007.github.io/claude-skills-universe/">
 <img src="docs/screenshots/design.jpg" alt="Design & UI Systems — Project Cards" width="100%"/>
 </a>
 
-<p><b><a href="https://jahidhasa007.github.io/claude-skills-collection/">👉 Open Full Interactive Showcase</a></b></p>
+<p><b><a href="https://jahidhasa007.github.io/claude-skills-universe/">👉 Open Full Interactive Showcase</a></b></p>
 
 </div>
 
@@ -450,8 +450,8 @@ Open-source SEO toolkit — pay-as-you-go alternative to Semrush and Ahrefs that
 
 ```bash
 # Clone this collection
-git clone https://github.com/jahidhasa007/claude-skills-collection.git
-cd claude-skills-collection
+git clone https://github.com/jahidhasa007/claude-skills-universe.git
+cd claude-skills-universe
 
 # Install npm packages (3D & visual effects)
 npm install
@@ -542,7 +542,7 @@ cd security-audit-skill/  # 6-phase security workflow
 ## Project Structure
 
 ```
-claude-skills-collection/
+claude-skills-universe/
 │
 ├── 🧠 AI & Agents
 │   ├── ecc/                   328 skills, 72 agents, 99 commands
@@ -608,6 +608,6 @@ Each project retains its original license. This collection is organized under MI
 
 <br/>
 
-[![Star this repo](https://img.shields.io/badge/⭐_Star_this_repo-yellow?style=for-the-badge&logo=github)](https://github.com/jahidhasa007/claude-skills-collection)
+[![Star this repo](https://img.shields.io/badge/⭐_Star_this_repo-yellow?style=for-the-badge&logo=github)](https://github.com/jahidhasa007/claude-skills-universe)
 
 </div>
