@@ -11,7 +11,7 @@
 [![Total Skills](https://img.shields.io/badge/Total_Skills-400+-blueviolet?style=for-the-badge)](.)
 [![Total Agents](https://img.shields.io/badge/AI_Agents-85+-critical?style=for-the-badge)](.)
 [![Total Projects](https://img.shields.io/badge/Projects-23-blue?style=for-the-badge)](.)
-[![Public APIs](https://img.shields.io/badge/APIs-1%2C400+-green?style=for-the-badge)](.)
+[![Public APIs](https://img.shields.io/badge/APIs-2%2C600+-green?style=for-the-badge)](.)
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 ---
 
-**23 open-source projects | 400+ AI skills | 85+ agents | 1,400+ APIs | 99 commands | 50+ design themes**
+**23 open-source projects | 400+ AI skills | 85+ agents | 2,600+ APIs | 99 commands | 50+ design themes**
 
 <br/>
 
@@ -70,7 +70,7 @@
 <td align="center"><b>🤖 85+</b><br/>AI Agents</td>
 <td align="center"><b>⚡ 99</b><br/>Commands</td>
 <td align="center"><b>📦 23</b><br/>Projects</td>
-<td align="center"><b>🔗 1,400+</b><br/>APIs</td>
+<td align="center"><b>🔗 2,600+</b><br/>APIs</td>
 <td align="center"><b>🎨 50+</b><br/>Themes</td>
 </tr>
 </table>
@@ -451,7 +451,7 @@ Open-source SEO toolkit — pay-as-you-go alternative to Semrush and Ahrefs that
 
 | Project | Highlights | APIs | Source |
 |:--------|:-----------|-----:|:-------|
-| **Public APIs** | A collective list of 1,400+ free APIs for development. Categorized across 40+ topics — Animals, Finance, Weather, Games, Music, Government, Geocoding, and more. The go-to reference for finding free APIs. | 1,400+ | [public-apis/public-apis](https://github.com/public-apis/public-apis) |
+| **Public APIs** | A collective list of 2,600+ free APIs for development. Categorized across 50+ topics — Animals, Finance, Weather, Games, Music, Government, Geocoding, and more. The go-to reference for finding free APIs. | 2,600+ | [public-apis/public-apis](https://github.com/public-apis/public-apis) |
 
 ---
 
@@ -587,7 +587,7 @@ claude-skills-universe/
 │   └── earshot/               922 sound designs
 │
 ├── 🔗 API Directory
-│   └── public-apis/            1,400+ free public APIs
+│   └── public-apis/            2,600+ free public APIs
 │
 └── 💎 3D & Visual (npm)
     ├── @react-three/fiber
