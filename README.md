@@ -41,19 +41,19 @@
 <div align="center">
 
 <a href="https://jahidhasa007.github.io/claude-skills-universe/">
-<img src="docs/screenshots/hero.jpg" alt="Claude Skills Collection — Visual Showcase" width="100%"/>
+<img src="docs/screenshots/hero.jpg?v=2" alt="Claude Skills Collection — Visual Showcase" width="100%"/>
 </a>
 
 <br/><br/>
 
 <a href="https://jahidhasa007.github.io/claude-skills-universe/">
-<img src="docs/screenshots/projects.jpg" alt="AI Agents & Skills — Project Cards" width="100%"/>
+<img src="docs/screenshots/projects.jpg?v=2" alt="AI Agents & Skills — Project Cards" width="100%"/>
 </a>
 
 <br/><br/>
 
 <a href="https://jahidhasa007.github.io/claude-skills-universe/">
-<img src="docs/screenshots/design.jpg" alt="Design & UI Systems — Project Cards" width="100%"/>
+<img src="docs/screenshots/design.jpg?v=2" alt="Design & UI Systems — Project Cards" width="100%"/>
 </a>
 
 <p><b><a href="https://jahidhasa007.github.io/claude-skills-universe/">👉 Open Full Interactive Showcase</a></b></p>
