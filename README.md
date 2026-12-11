@@ -30,7 +30,33 @@
 
 <br/>
 
-**[🌐 Browse the Visual Showcase](https://jahidhasa007.github.io/claude-skills-collection/)** — Interactive catalog with filters, agent lists, and project details
+### [🌐 Browse the Interactive Visual Showcase →](https://jahidhasa007.github.io/claude-skills-collection/)
+
+</div>
+
+---
+
+## Visual Preview
+
+<div align="center">
+
+<a href="https://jahidhasa007.github.io/claude-skills-collection/">
+<img src="docs/screenshots/hero.jpg" alt="Claude Skills Collection — Visual Showcase" width="100%"/>
+</a>
+
+<br/><br/>
+
+<a href="https://jahidhasa007.github.io/claude-skills-collection/">
+<img src="docs/screenshots/projects.jpg" alt="AI Agents & Skills — Project Cards" width="100%"/>
+</a>
+
+<br/><br/>
+
+<a href="https://jahidhasa007.github.io/claude-skills-collection/">
+<img src="docs/screenshots/design.jpg" alt="Design & UI Systems — Project Cards" width="100%"/>
+</a>
+
+<p><b><a href="https://jahidhasa007.github.io/claude-skills-collection/">👉 Open Full Interactive Showcase</a></b></p>
 
 </div>
 
@@ -38,43 +64,43 @@
 
 ## At a Glance
 
-| Metric | Count |
-|:-------|------:|
-| Open-Source Projects | **22** |
-| AI Skills & Workflows | **400+** |
-| AI Agents | **85+** |
-| Slash Commands | **99** |
-| Design Themes | **50+** |
-| Sound Designs | **922** |
-| Total Files | **96,000+** |
-| Categories | **7** |
+<table>
+<tr>
+<td align="center"><b>🧠 400+</b><br/>AI Skills</td>
+<td align="center"><b>🤖 85+</b><br/>AI Agents</td>
+<td align="center"><b>⚡ 99</b><br/>Commands</td>
+<td align="center"><b>📦 22</b><br/>Projects</td>
+<td align="center"><b>🎨 50+</b><br/>Themes</td>
+<td align="center"><b>🔊 922</b><br/>Sounds</td>
+</tr>
+</table>
 
 ---
 
 ## Table of Contents
 
-- [AI Agents & Skills](#-ai-agents--skills)
+- [🧠 AI Agents & Skills](#-ai-agents--skills)
   - [ECC — 328 skills, 72 agents, 99 commands](#ecc--the-agent-harness-operating-system)
   - [Sellbird — 17 skills, 5 agents](#sellbird--ai-sales-automation)
   - [Paperclip — 2 agents](#paperclip--ai-development-platform)
   - [Open Generative AI](#open-generative-ai)
-- [Design & UI Systems](#-design--ui-systems)
+- [🎨 Design & UI Systems](#-design--ui-systems)
   - [Hallmark — 50+ themes](#hallmark--anti-ai-design-system)
   - [Impeccable — 5 agents](#impeccable--pixel-perfect-design-skill)
   - [Anatomy](#anatomy--technical-illustration-system)
   - [Unslop](#unslop--anti-generic-design)
   - [Ponytail](#ponytail--the-lazy-senior-dev)
-- [3D & Visual Effects](#-3d--visual-effects)
-- [Developer Skills & Tools](#-developer-skills--tools)
-- [Productivity & Business Apps](#-productivity--business-apps)
-- [SEO & Marketing](#-seo--marketing)
-- [Audio & Media](#-audio--media)
-- [Quick Start](#-quick-start)
-- [Full Agent & Skill Index](#-full-agent--skill-index)
+- [💎 3D & Visual Effects](#-3d--visual-effects)
+- [🛠️ Developer Skills & Tools](#%EF%B8%8F-developer-skills--tools)
+- [💼 Productivity & Business Apps](#-productivity--business-apps)
+- [📈 SEO & Marketing](#-seo--marketing)
+- [🎵 Audio & Media](#-audio--media)
+- [🚀 Quick Start](#-quick-start)
+- [📋 Full Agent & Skill Index](#-full-agent--skill-index)
 
 ---
 
-## AI Agents & Skills
+## 🧠 AI Agents & Skills
 
 ### ECC — The Agent Harness Operating System
 > **328 skills** | **72 agents** | **99 commands** | **4,951 files**
@@ -86,7 +112,7 @@ The operating system for AI agent harnesses. Skills, instincts, memory, security
 **Runs across:** Claude Code, Codex, Cursor, OpenCode, Gemini, Zed, Copilot
 
 <details>
-<summary><b>All 72 Agents</b></summary>
+<summary><b>🔍 View all 72 Agents</b></summary>
 
 | Agent | Role |
 |:------|:-----|
@@ -166,7 +192,7 @@ The operating system for AI agent harnesses. Skills, instincts, memory, security
 </details>
 
 <details>
-<summary><b>All 328 Skills (top categories)</b></summary>
+<summary><b>📚 View all 328 Skills (top categories)</b></summary>
 
 **Agent Development:** `agent-introspection-debugging` · `agent-sort` · `agentic-os` · `autonomous-loops` · `continuous-agent-loop` · `agent-eval` · `agent-harness-constr...` · `ai-regression-testing` · `mcp-server-patterns` · `mcp-dependency-review` · `skill-host-compat` · `unified-memory` · `verification-loop`
 
@@ -212,7 +238,7 @@ AI-powered sales platform with specialized agents that automate the entire sales
 | `handler` | Response handling and follow-ups |
 
 <details>
-<summary><b>All 17 Skills</b></summary>
+<summary><b>📚 View all 17 Skills</b></summary>
 
 | Skill | What It Does |
 |:------|:-------------|
@@ -263,7 +289,7 @@ Open-source alternative to AI video platforms. Unrestricted generative AI for vi
 
 ---
 
-## Design & UI Systems
+## 🎨 Design & UI Systems
 
 ### Hallmark — Anti-AI Design System
 > **50+ themes** | **Design linting** | **860 files**
@@ -327,7 +353,7 @@ Design tools and creative workflows with a "lazy senior dev" philosophy — maxi
 
 ---
 
-## 3D & Visual Effects
+## 💎 3D & Visual Effects
 
 | Project | What It Does | Source |
 |:--------|:-------------|:-------|
@@ -340,7 +366,7 @@ Design tools and creative workflows with a "lazy senior dev" philosophy — maxi
 
 ---
 
-## Developer Skills & Tools
+## 🛠️ Developer Skills & Tools
 
 ### Matt Pocock Skills — TypeScript Mastery
 > **5 skill categories** | **227 files**
@@ -378,7 +404,7 @@ Cloudflare's security auditing skill that turns your AI agent into a security au
 
 ---
 
-## Productivity & Business Apps
+## 💼 Productivity & Business Apps
 
 | Project | Description | Files | Source |
 |:--------|:------------|------:|:-------|
@@ -391,7 +417,7 @@ Cloudflare's security auditing skill that turns your AI agent into a security au
 
 ---
 
-## SEO & Marketing
+## 📈 SEO & Marketing
 
 ### Open SEO — Semrush/Ahrefs Alternative
 > **Built-in AI agent skills** | **2,728 files**
@@ -410,7 +436,7 @@ Open-source SEO toolkit — pay-as-you-go alternative to Semrush and Ahrefs that
 
 ---
 
-## Audio & Media
+## 🎵 Audio & Media
 
 | Project | Highlights | Files | Source |
 |:--------|:-----------|------:|:-------|
@@ -420,7 +446,7 @@ Open-source SEO toolkit — pay-as-you-go alternative to Semrush and Ahrefs that
 
 ---
 
-## Quick Start
+## 🚀 Quick Start
 
 ```bash
 # Clone this collection
@@ -439,10 +465,10 @@ cd security-audit-skill/  # 6-phase security workflow
 
 ---
 
-## Full Agent & Skill Index
+## 📋 Full Agent & Skill Index
 
 <details>
-<summary><b>All 85+ Agents across all projects</b></summary>
+<summary><b>🤖 All 85+ Agents across all projects</b></summary>
 
 ### ECC Agents (72)
 `a11y-architect` · `agent-evaluator` · `architect` · `bengali-reviewer` · `build-error-resolver` · `chief-of-staff` · `code-architect` · `code-explorer` · `code-reviewer` · `code-simplifier` · `comment-analyzer` · `commit-reviewer` · `conversation-analyzer` · `cpp-build-resolver` · `cpp-reviewer` · `csharp-reviewer` · `dart-build-resolver` · `database-reviewer` · `django-build-resolver` · `django-reviewer` · `doc-updater` · `docs-lookup` · `e2e-runner` · `fastapi-reviewer` · `flutter-reviewer` · `fsharp-reviewer` · `gan-evaluator` · `gan-generator` · `gan-planner` · `gdscript-reviewer` · `go-build-resolver` · `go-reviewer` · `harmonyos-app-resolver` · `harness-optimizer` · `healthcare-reviewer` · `homelab-architect` · `java-build-resolver` · `java-reviewer` · `kotlin-build-resolver` · `kotlin-reviewer` · `loop-operator` · `marketing-agent` · `mle-reviewer` · `network-architect` · `network-config-reviewer` · `network-troubleshooter` · `opensource-forker` · `opensource-packager` · `opensource-sanitizer` · `performance-optimizer` · `php-reviewer` · `planner` · `pr-test-analyzer` · `python-reviewer` · `pytorch-build-resolver` · `rag-pipeline-reviewer` · `react-build-resolver` · `react-reviewer` · `refactor-cleaner` · `ruby-reviewer` · `rust-build-resolver` · `rust-reviewer` · `security-reviewer` · `seo-specialist` · `silent-failure-hunter` · `spec-miner` · `swift-build-resolver` · `swift-reviewer` · `tdd-guide` · `type-design-analyzer` · `typescript-reviewer` · `vue-reviewer`
@@ -465,7 +491,7 @@ cd security-audit-skill/  # 6-phase security workflow
 </details>
 
 <details>
-<summary><b>All 400+ Skills organized by domain</b></summary>
+<summary><b>⚡ All 400+ Skills organized by domain</b></summary>
 
 ### Agent Development & AI (30+ skills)
 `agent-introspection-debugging` · `agent-sort` · `agentic-os` · `autonomous-loops` · `continuous-agent-loop` · `agent-eval` · `agent-harness-constr...` · `ai-regression-testing` · `mcp-server-patterns` · `mcp-dependency-review` · `skill-host-compat` · `unified-memory` · `verification-loop` · `eval-harness` · `mle-workflow` · `fal-ai-media` · `exa-search` · `deep-research` · `content-hash-cache-p...` · `context-budget` · `codebase-onboarding` *and more...*
@@ -518,24 +544,24 @@ cd security-audit-skill/  # 6-phase security workflow
 ```
 claude-skills-collection/
 │
-├── AI & Agents
+├── 🧠 AI & Agents
 │   ├── ecc/                   328 skills, 72 agents, 99 commands
 │   ├── sellbird/              17 skills, 5 agents, MCP server
 │   ├── paperclip/             2 agents, AI dev platform
 │   └── open-generative-ai/    AI video generation
 │
-├── Design & UI
+├── 🎨 Design & UI
 │   ├── hallmark/              50+ themes, design linting
 │   ├── impeccable/            5 agents, critique & audit
 │   ├── anatomy/               SVG, WebGL, 3D illustrations
 │   ├── skills/unslop/         Anti-generic design
 │   └── ponytail/              Creative workflows
 │
-├── Developer Tools
+├── 🛠️ Developer Tools
 │   ├── mattpocock-skills/     TypeScript mastery, 5 categories
 │   └── security-audit-skill/  6-phase security workflow
 │
-├── Productivity & Business
+├── 💼 Productivity & Business
 │   ├── appflowy/              Notion alternative (4,597 files)
 │   ├── openproject/           Project management (27,658 files)
 │   ├── cal.diy/               Scheduling (7,712 files)
@@ -543,15 +569,15 @@ claude-skills-collection/
 │   ├── cap/                   Screen recording (6,344 files)
 │   └── openwhispr/            Private messaging (4,835 files)
 │
-├── SEO & Marketing
+├── 📈 SEO & Marketing
 │   └── open-seo/              Semrush/Ahrefs alternative (2,728 files)
 │
-├── Audio & Media
+├── 🎵 Audio & Media
 │   ├── claude-eyes/           Video perception for AI
 │   ├── voicestudio/           Voice synthesis, 1 agent
 │   └── earshot/               922 sound designs
 │
-└── 3D & Visual (npm)
+└── 💎 3D & Visual (npm)
     ├── @react-three/fiber
     ├── liquid-glass-js
     ├── shadergradient
@@ -582,6 +608,6 @@ Each project retains its original license. This collection is organized under MI
 
 <br/>
 
-[![Star this repo](https://img.shields.io/badge/Star_this_repo-yellow?style=for-the-badge&logo=github)](https://github.com/jahidhasa007/claude-skills-collection)
+[![Star this repo](https://img.shields.io/badge/⭐_Star_this_repo-yellow?style=for-the-badge&logo=github)](https://github.com/jahidhasa007/claude-skills-collection)
 
 </div>
