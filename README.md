@@ -10,8 +10,8 @@
 
 [![Total Skills](https://img.shields.io/badge/Total_Skills-400+-blueviolet?style=for-the-badge)](.)
 [![Total Agents](https://img.shields.io/badge/AI_Agents-85+-critical?style=for-the-badge)](.)
-[![Total Projects](https://img.shields.io/badge/Projects-22-blue?style=for-the-badge)](.)
-[![Total Files](https://img.shields.io/badge/Files-96%2C000+-green?style=for-the-badge)](.)
+[![Total Projects](https://img.shields.io/badge/Projects-23-blue?style=for-the-badge)](.)
+[![Public APIs](https://img.shields.io/badge/APIs-1%2C400+-green?style=for-the-badge)](.)
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 ---
 
-**22 open-source projects | 400+ AI skills | 85+ agents | 99 commands | 50+ design themes | 96,000+ files**
+**23 open-source projects | 400+ AI skills | 85+ agents | 1,400+ APIs | 99 commands | 50+ design themes**
 
 <br/>
 
@@ -69,9 +69,9 @@
 <td align="center"><b>🧠 400+</b><br/>AI Skills</td>
 <td align="center"><b>🤖 85+</b><br/>AI Agents</td>
 <td align="center"><b>⚡ 99</b><br/>Commands</td>
-<td align="center"><b>📦 22</b><br/>Projects</td>
+<td align="center"><b>📦 23</b><br/>Projects</td>
+<td align="center"><b>🔗 1,400+</b><br/>APIs</td>
 <td align="center"><b>🎨 50+</b><br/>Themes</td>
-<td align="center"><b>🔊 922</b><br/>Sounds</td>
 </tr>
 </table>
 
@@ -95,6 +95,7 @@
 - [💼 Productivity & Business Apps](#-productivity--business-apps)
 - [📈 SEO & Marketing](#-seo--marketing)
 - [🎵 Audio & Media](#-audio--media)
+- [🔗 API Directory](#-api-directory)
 - [🚀 Quick Start](#-quick-start)
 - [📋 Full Agent & Skill Index](#-full-agent--skill-index)
 
@@ -446,6 +447,14 @@ Open-source SEO toolkit — pay-as-you-go alternative to Semrush and Ahrefs that
 
 ---
 
+## 🔗 API Directory
+
+| Project | Highlights | APIs | Source |
+|:--------|:-----------|-----:|:-------|
+| **Public APIs** | A collective list of 1,400+ free APIs for development. Categorized across 40+ topics — Animals, Finance, Weather, Games, Music, Government, Geocoding, and more. The go-to reference for finding free APIs. | 1,400+ | [public-apis/public-apis](https://github.com/public-apis/public-apis) |
+
+---
+
 ## 🚀 Quick Start
 
 ```bash
@@ -576,6 +585,9 @@ claude-skills-universe/
 │   ├── claude-eyes/           Video perception for AI
 │   ├── voicestudio/           Voice synthesis, 1 agent
 │   └── earshot/               922 sound designs
+│
+├── 🔗 API Directory
+│   └── public-apis/            1,400+ free public APIs
 │
 └── 💎 3D & Visual (npm)
     ├── @react-three/fiber
