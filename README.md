@@ -8,10 +8,10 @@
 
 <br/>
 
-[![Total Skills](https://img.shields.io/badge/Total_Skills-100+-blueviolet?style=for-the-badge)](.)
+[![Total Skills](https://img.shields.io/badge/Total_Skills-400+-blueviolet?style=for-the-badge)](.)
+[![Total Agents](https://img.shields.io/badge/AI_Agents-85+-critical?style=for-the-badge)](.)
 [![Total Projects](https://img.shields.io/badge/Projects-22-blue?style=for-the-badge)](.)
 [![Total Files](https://img.shields.io/badge/Files-96%2C000+-green?style=for-the-badge)](.)
-[![AI Agents](https://img.shields.io/badge/AI_Agents-10+-orange?style=for-the-badge)](.)
 
 <br/>
 
@@ -26,20 +26,22 @@
 
 ---
 
-**A handpicked collection of 22 open-source projects, 100+ AI skills, 10+ agents, 48 specialized workflows, and 50+ design themes — everything you need to build, design, automate, and ship with AI.**
+**22 open-source projects | 400+ AI skills | 85+ agents | 99 commands | 50+ design themes | 96,000+ files**
 
 </div>
 
 ---
 
-## Overview
+## At a Glance
 
 | Metric | Count |
 |:-------|------:|
 | Open-Source Projects | **22** |
-| AI Skills & Workflows | **100+** |
-| AI Agents | **10+** |
+| AI Skills & Workflows | **400+** |
+| AI Agents | **85+** |
+| Slash Commands | **99** |
 | Design Themes | **50+** |
+| Sound Designs | **922** |
 | Total Files | **96,000+** |
 | Categories | **7** |
 
@@ -48,23 +50,162 @@
 ## Table of Contents
 
 - [AI Agents & Skills](#-ai-agents--skills)
+  - [ECC — 328 skills, 72 agents, 99 commands](#ecc--the-agent-harness-operating-system)
+  - [Sellbird — 17 skills, 5 agents](#sellbird--ai-sales-automation)
+  - [Paperclip — 2 agents](#paperclip--ai-development-platform)
+  - [Open Generative AI](#open-generative-ai)
 - [Design & UI Systems](#-design--ui-systems)
+  - [Hallmark — 50+ themes](#hallmark--anti-ai-design-system)
+  - [Impeccable — 5 agents](#impeccable--pixel-perfect-design-skill)
+  - [Anatomy](#anatomy--technical-illustration-system)
+  - [Unslop](#unslop--anti-generic-design)
+  - [Ponytail](#ponytail--the-lazy-senior-dev)
 - [3D & Visual Effects](#-3d--visual-effects)
 - [Developer Skills & Tools](#-developer-skills--tools)
 - [Productivity & Business Apps](#-productivity--business-apps)
 - [SEO & Marketing](#-seo--marketing)
 - [Audio & Media](#-audio--media)
 - [Quick Start](#-quick-start)
-- [Full Skill Index](#-full-skill-index)
+- [Full Agent & Skill Index](#-full-agent--skill-index)
 
 ---
 
 ## AI Agents & Skills
 
-### Sellbird — AI Sales Automation
-> **17 specialized sales skills** | **MCP server** | **325 files**
+### ECC — The Agent Harness Operating System
+> **328 skills** | **72 agents** | **99 commands** | **4,951 files**
+>
+> GitHub Trending #1 | Global Rank #15 | 321k stars | 47k forks
 
-AI-powered sales platform with agents that automate prospecting, outreach, and deal closing.
+The operating system for AI agent harnesses. Skills, instincts, memory, security scanning, and research-first development — a complete system, not a config pack.
+
+**Runs across:** Claude Code, Codex, Cursor, OpenCode, Gemini, Zed, Copilot
+
+<details>
+<summary><b>All 72 Agents</b></summary>
+
+| Agent | Role |
+|:------|:-----|
+| `a11y-architect` | Accessibility architecture and compliance |
+| `agent-evaluator` | AI agent performance evaluation |
+| `architect` | System architecture and design |
+| `bengali-reviewer` | Bengali language code review |
+| `build-error-resolver` | General build error resolution |
+| `chief-of-staff` | Strategic coordination agent |
+| `code-architect` | Code architecture decisions |
+| `code-explorer` | Codebase exploration and navigation |
+| `code-reviewer` | General code review |
+| `code-simplifier` | Code simplification and cleanup |
+| `comment-analyzer` | Code comment analysis |
+| `commit-reviewer` | Git commit review |
+| `conversation-analyzer` | Conversation analysis |
+| `cpp-build-resolver` | C++ build error resolution |
+| `cpp-reviewer` | C++ code review |
+| `csharp-reviewer` | C# code review |
+| `dart-build-resolver` | Dart/Flutter build resolution |
+| `database-reviewer` | Database schema and query review |
+| `django-build-resolver` | Django build error resolution |
+| `django-reviewer` | Django code review |
+| `doc-updater` | Documentation updates |
+| `docs-lookup` | Documentation lookup and search |
+| `e2e-runner` | End-to-end test runner |
+| `fastapi-reviewer` | FastAPI code review |
+| `flutter-reviewer` | Flutter code review |
+| `fsharp-reviewer` | F# code review |
+| `gan-evaluator` | GAN model evaluation |
+| `gan-generator` | GAN content generation |
+| `gan-planner` | GAN architecture planning |
+| `gdscript-reviewer` | GDScript (Godot) code review |
+| `go-build-resolver` | Go build error resolution |
+| `go-reviewer` | Go code review |
+| `harmonyos-app-resolver` | HarmonyOS app troubleshooting |
+| `harness-optimizer` | Agent harness optimization |
+| `healthcare-reviewer` | Healthcare code compliance review |
+| `homelab-architect` | Home lab infrastructure architecture |
+| `java-build-resolver` | Java build error resolution |
+| `java-reviewer` | Java code review |
+| `kotlin-build-resolver` | Kotlin build error resolution |
+| `kotlin-reviewer` | Kotlin code review |
+| `loop-operator` | Loop and iteration optimization |
+| `marketing-agent` | Marketing content and strategy |
+| `mle-reviewer` | ML engineering review |
+| `network-architect` | Network architecture design |
+| `network-config-reviewer` | Network configuration review |
+| `network-troubleshooter` | Network debugging and diagnostics |
+| `opensource-forker` | Open-source fork management |
+| `opensource-packager` | Open-source package publishing |
+| `opensource-sanitizer` | Open-source code sanitization |
+| `performance-optimizer` | Performance profiling and optimization |
+| `php-reviewer` | PHP code review |
+| `planner` | Task and project planning |
+| `pr-test-analyzer` | Pull request test analysis |
+| `python-reviewer` | Python code review |
+| `pytorch-build-resolver` | PyTorch build error resolution |
+| `rag-pipeline-reviewer` | RAG pipeline review |
+| `react-build-resolver` | React build error resolution |
+| `react-reviewer` | React code review |
+| `refactor-cleaner` | Refactoring and code cleanup |
+| `ruby-reviewer` | Ruby code review |
+| `rust-build-resolver` | Rust build error resolution |
+| `rust-reviewer` | Rust code review |
+| `security-reviewer` | Security vulnerability review |
+| `seo-specialist` | SEO optimization and analysis |
+| `silent-failure-hunter` | Silent failure detection |
+| `spec-miner` | Specification extraction |
+| `swift-build-resolver` | Swift build error resolution |
+| `swift-reviewer` | Swift code review |
+| `tdd-guide` | Test-driven development guidance |
+| `type-design-analyzer` | Type system design analysis |
+| `typescript-reviewer` | TypeScript code review |
+| `vue-reviewer` | Vue.js code review |
+
+</details>
+
+<details>
+<summary><b>All 328 Skills (top categories)</b></summary>
+
+**Agent Development:** `agent-introspection-debugging` · `agent-sort` · `agentic-os` · `autonomous-loops` · `continuous-agent-loop` · `agent-eval` · `agent-harness-constr...` · `ai-regression-testing` · `mcp-server-patterns` · `mcp-dependency-review` · `skill-host-compat` · `unified-memory` · `verification-loop`
+
+**Code Review & Quality:** `coding-standards` · `ecc-conventions` · `ecc-contribution-review` · `context-and-decisions` · `change-impact` · `module-governance` · `module-regression`
+
+**Testing:** `benchmark-methodology` · `e2e-testing` · `tdd-workflow` · `test-collaboration`
+
+**Research & Strategy:** `deep-research` · `market-research` · `competitive-platform-analysis` · `competitive-report-structure` · `strategic-compact` · `investor-materials` · `investor-outreach`
+
+**Content & Marketing:** `article-writing` · `brand-discovery` · `brand-voice` · `content-engine` · `crosspost` · `x-api`
+
+**Frontend & UI:** `frontend-patterns` · `frontend-slides` · `ui-canvas` · `nextjs-turbopack`
+
+**Backend:** `api-design` · `backend-patterns` · `bun-runtime`
+
+**ML & AI:** `mle-workflow` · `eval-harness` · `fal-ai-media` · `exa-search` · `content-hash-cache-p...`
+
+**DevOps:** `dmux-workflows` · `plan-canvas` · `product-capability`
+
+**Media:** `video-editing`
+
+**Documentation:** `docs-governance` · `documentation-lookup` · `codebase-onboarding`
+
+*...and 249+ more specialized skills*
+
+</details>
+
+[Source: affaan-m/ecc](https://github.com/affaan-m/ecc)
+
+---
+
+### Sellbird — AI Sales Automation
+> **17 skills** | **5 AI agents** | **MCP server** | **325 files**
+
+AI-powered sales platform with specialized agents that automate the entire sales pipeline.
+
+| Agent | Role |
+|:------|:-----|
+| `analyst` | Data analysis and insights |
+| `scout` | Lead discovery and prospecting |
+| `writer` | Sales copy and email drafting |
+| `sender` | Outreach automation |
+| `handler` | Response handling and follow-ups |
 
 <details>
 <summary><b>All 17 Skills</b></summary>
@@ -95,74 +236,8 @@ AI-powered sales platform with agents that automate prospecting, outreach, and d
 
 ---
 
-### ECC — The Agent Harness Operating System
-> **48 specialized skills** | **Multiple AI agents** | **4,951 files**
-
-A massive AI skills collection covering everything from deep research to video editing, brand discovery to security review.
-
-<details>
-<summary><b>All 48 Skills</b></summary>
-
-| Skill | Category |
-|:------|:---------|
-| `agent-introspection-debugging` | Agent Development |
-| `agent-sort` | Agent Development |
-| `api-design` | Backend |
-| `article-writing` | Content |
-| `backend-patterns` | Backend |
-| `benchmark-methodology` | Testing |
-| `brand-discovery` | Marketing |
-| `brand-voice` | Marketing |
-| `bun-runtime` | Runtime |
-| `change-impact` | DevOps |
-| `coding-standards` | Code Quality |
-| `competitive-platform-analysis` | Research |
-| `competitive-report-structure` | Research |
-| `content-engine` | Content |
-| `context-and-decisions` | Architecture |
-| `crosspost` | Social Media |
-| `deep-research` | Research |
-| `dmux-workflows` | Workflows |
-| `docs-governance` | Documentation |
-| `documentation-lookup` | Documentation |
-| `e2e-testing` | Testing |
-| `ecc-contribution-review` | Code Review |
-| `ecc-conventions` | Code Quality |
-| `eval-harness` | AI Evaluation |
-| `exa-search` | Search |
-| `fal-ai-media` | AI Media |
-| `frontend-patterns` | Frontend |
-| `frontend-slides` | Presentation |
-| `investor-materials` | Business |
-| `investor-outreach` | Business |
-| `market-research` | Research |
-| `mcp-dependency-review` | MCP |
-| `mcp-server-patterns` | MCP |
-| `mle-workflow` | ML Engineering |
-| `module-governance` | Architecture |
-| `module-regression` | Testing |
-| `nextjs-turbopack` | Frontend |
-| `plan-canvas` | Planning |
-| `product-capability` | Product |
-| `security-review` | Security |
-| `skill-host-compat` | Compatibility |
-| `strategic-compact` | Strategy |
-| `tdd-workflow` | Testing |
-| `test-collaboration` | Testing |
-| `ui-canvas` | Design |
-| `unified-memory` | AI Memory |
-| `verification-loop` | Quality |
-| `video-editing` | Media |
-| `x-api` | Social Media |
-
-</details>
-
-[Source: affaan-m/ecc](https://github.com/affaan-m/ecc)
-
----
-
 ### Paperclip — AI Development Platform
-> **2 specialized agents** | **17,300 files**
+> **2 agents** | **17,300 files**
 
 Full-stack AI platform for managing agents with codemod runners and automated workflows.
 
@@ -202,17 +277,17 @@ A design skill for Claude Code, Codex, Cursor and OpenCode that **refuses to loo
 ---
 
 ### Impeccable — Pixel-Perfect Design Skill
-> **Design agents** | **Critique & audit system** | **5,257 files**
+> **5 specialized agents** | **Critique & audit system** | **5,257 files**
 
 The quality bar for shipping with AI agents. Removes slop, improves what's there, creates what's new, and checks results with built-in `critique` and `audit` workflows.
 
-**Key Features:**
-- Automatic slop removal
-- Built-in `critique` for design review
-- Built-in `audit` for quality checks
-- Asset production agents
-- Finish reviewer agents
-- Design documentation generation
+| Agent | Role |
+|:------|:-----|
+| `impeccable-asset-producer` | Clean reusable raster asset production |
+| `impeccable-documenter` | Design system documentation (DESIGN.md) |
+| `impeccable-finish-reviewer` | Quality review against direction contract |
+| `impeccable-manual-edit-applier` | Live manual copy-edit application |
+| `impeccable-motion-reviewer` | Animation and motion review |
 
 [Source: pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
@@ -250,12 +325,12 @@ Design tools and creative workflows with a "lazy senior dev" philosophy — maxi
 
 ## 3D & Visual Effects
 
-| Project | What It Does | Files | Source |
-|:--------|:-------------|------:|:-------|
-| **React Three Fiber** | React renderer for Three.js — build 3D scenes with JSX. The most popular React 3D library. | npm | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) |
-| **Liquid Glass JS** | Realistic liquid glass visual effects with real-time rendering | npm | [dashersw/liquid-glass-js](https://github.com/dashersw/liquid-glass-js) |
-| **ShaderGradient** | Animated shader gradients for stunning web backgrounds and hero sections | npm | [ruucm/shadergradient](https://github.com/ruucm/shadergradient) |
-| **Liquid Logo** | Fluid, animated logo effects with customizable physics | npm | [paper-design/liquid-logo](https://github.com/paper-design/liquid-logo) |
+| Project | What It Does | Source |
+|:--------|:-------------|:-------|
+| **React Three Fiber** | React renderer for Three.js — build 3D scenes with JSX. The most popular React 3D library. | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) |
+| **Liquid Glass JS** | Realistic liquid glass visual effects with real-time rendering | [dashersw/liquid-glass-js](https://github.com/dashersw/liquid-glass-js) |
+| **ShaderGradient** | Animated shader gradients for stunning web backgrounds and hero sections | [ruucm/shadergradient](https://github.com/ruucm/shadergradient) |
+| **Liquid Logo** | Fluid, animated logo effects with customizable physics | [paper-design/liquid-logo](https://github.com/paper-design/liquid-logo) |
 
 *Installed via npm — available in `node_modules/`*
 
@@ -333,30 +408,11 @@ Open-source SEO toolkit — pay-as-you-go alternative to Semrush and Ahrefs that
 
 ## Audio & Media
 
-### Claude Eyes — Video Perception for AI
-> **33 files**
-
-Give your coding agent eyes for video. Claude and other coding agents can read text and look at images, but can't watch video — Claude Eyes bridges that gap.
-
-[Source: moritzkremb/claude-eyes](https://github.com/moritzkremb/claude-eyes)
-
----
-
-### VoiceStudio — Voice Synthesis
-> **5,158 files**
-
-Voice synthesis and audio creation studio. Build, customize, and generate voice content with AI.
-
-[Source: debpalash/voicestudio](https://github.com/debpalash/voicestudio)
-
----
-
-### Earshot — Sound Effects for AI
-> **922 sound designs** | **1,485 files**
-
-Sound effects engine for coding agents. Contains a catalogue of 922 designs — most realistic ones are recorded sounds rebuilt in code. The agent asks in words, Earshot renders a new take of the best match.
-
-[Source: Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
+| Project | Highlights | Files | Source |
+|:--------|:-----------|------:|:-------|
+| **Claude Eyes** | Give your coding agent eyes for video. Bridges the gap between text/image AI and video content. | 33 | [moritzkremb/claude-eyes](https://github.com/moritzkremb/claude-eyes) |
+| **VoiceStudio** | Voice synthesis and audio creation studio. Build, customize, and generate voice content with AI. 1 agent (`owner-judge`). | 5,158 | [debpalash/voicestudio](https://github.com/debpalash/voicestudio) |
+| **Earshot** | Sound effects for AI agents. 922 sound designs — most realistic ones are recorded sounds rebuilt in code. Agent asks in words, Earshot renders a match. | 1,485 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) |
 
 ---
 
@@ -371,57 +427,83 @@ cd claude-skills-collection
 npm install
 
 # Explore any project
-cd sellbird/          # Sales automation
-cd ecc/               # AI skills platform
-cd hallmark/          # Design system
-cd security-audit-skill/  # Security auditing
+cd ecc/                   # 328 skills, 72 agents
+cd sellbird/              # Sales automation
+cd hallmark/              # 50+ design themes
+cd security-audit-skill/  # 6-phase security workflow
 ```
 
 ---
 
-## Full Skill Index
+## Full Agent & Skill Index
 
 <details>
-<summary><b>Click to expand — All 100+ skills organized by category</b></summary>
+<summary><b>All 85+ Agents across all projects</b></summary>
+
+### ECC Agents (72)
+`a11y-architect` · `agent-evaluator` · `architect` · `bengali-reviewer` · `build-error-resolver` · `chief-of-staff` · `code-architect` · `code-explorer` · `code-reviewer` · `code-simplifier` · `comment-analyzer` · `commit-reviewer` · `conversation-analyzer` · `cpp-build-resolver` · `cpp-reviewer` · `csharp-reviewer` · `dart-build-resolver` · `database-reviewer` · `django-build-resolver` · `django-reviewer` · `doc-updater` · `docs-lookup` · `e2e-runner` · `fastapi-reviewer` · `flutter-reviewer` · `fsharp-reviewer` · `gan-evaluator` · `gan-generator` · `gan-planner` · `gdscript-reviewer` · `go-build-resolver` · `go-reviewer` · `harmonyos-app-resolver` · `harness-optimizer` · `healthcare-reviewer` · `homelab-architect` · `java-build-resolver` · `java-reviewer` · `kotlin-build-resolver` · `kotlin-reviewer` · `loop-operator` · `marketing-agent` · `mle-reviewer` · `network-architect` · `network-config-reviewer` · `network-troubleshooter` · `opensource-forker` · `opensource-packager` · `opensource-sanitizer` · `performance-optimizer` · `php-reviewer` · `planner` · `pr-test-analyzer` · `python-reviewer` · `pytorch-build-resolver` · `rag-pipeline-reviewer` · `react-build-resolver` · `react-reviewer` · `refactor-cleaner` · `ruby-reviewer` · `rust-build-resolver` · `rust-reviewer` · `security-reviewer` · `seo-specialist` · `silent-failure-hunter` · `spec-miner` · `swift-build-resolver` · `swift-reviewer` · `tdd-guide` · `type-design-analyzer` · `typescript-reviewer` · `vue-reviewer`
+
+### Sellbird Agents (5)
+`analyst` · `scout` · `writer` · `sender` · `handler`
+
+### Impeccable Agents (5)
+`impeccable-asset-producer` · `impeccable-documenter` · `impeccable-finish-reviewer` · `impeccable-manual-edit-applier` · `impeccable-motion-reviewer`
+
+### Paperclip Agents (2)
+`codemod-runner` · `token-auditor`
+
+### VoiceStudio Agents (1)
+`owner-judge`
+
+### Cap Agents (1)
+`coderabbit-pr-reviewer`
+
+</details>
+
+<details>
+<summary><b>All 400+ Skills organized by domain</b></summary>
+
+### Agent Development & AI (30+ skills)
+`agent-introspection-debugging` · `agent-sort` · `agentic-os` · `autonomous-loops` · `continuous-agent-loop` · `agent-eval` · `agent-harness-constr...` · `ai-regression-testing` · `mcp-server-patterns` · `mcp-dependency-review` · `skill-host-compat` · `unified-memory` · `verification-loop` · `eval-harness` · `mle-workflow` · `fal-ai-media` · `exa-search` · `deep-research` · `content-hash-cache-p...` · `context-budget` · `codebase-onboarding` *and more...*
+
+### Code Review — Language-Specific Agents (20)
+`python-reviewer` · `typescript-reviewer` · `react-reviewer` · `rust-reviewer` · `go-reviewer` · `java-reviewer` · `kotlin-reviewer` · `swift-reviewer` · `ruby-reviewer` · `php-reviewer` · `cpp-reviewer` · `csharp-reviewer` · `fsharp-reviewer` · `django-reviewer` · `fastapi-reviewer` · `flutter-reviewer` · `vue-reviewer` · `gdscript-reviewer` · `healthcare-reviewer` · `database-reviewer`
+
+### Build Error Resolution (10)
+`build-error-resolver` · `cpp-build-resolver` · `dart-build-resolver` · `django-build-resolver` · `go-build-resolver` · `java-build-resolver` · `kotlin-build-resolver` · `pytorch-build-resolver` · `react-build-resolver` · `rust-build-resolver` · `swift-build-resolver`
 
 ### Sales & Business (17 skills)
 `account_navigation` · `brand_mentions` · `email_frameworks` · `lead_qualification` · `linkedin_outreach` · `objection_handling` · `offer_strategy` · `posting_to_social` · `prospecting_tactics` · `sales_methodology` · `selling_to_startups` · `signal_playbook` · `social_customer_questions` · `social_finished_work` · `social_local_and_seasonal` · `social_proof` · `social_what_we_learned`
 
-### AI & Agent Development (12 skills)
-`agent-introspection-debugging` · `agent-sort` · `eval-harness` · `mcp-dependency-review` · `mcp-server-patterns` · `mle-workflow` · `skill-host-compat` · `unified-memory` · `verification-loop` · `codemod-runner` · `token-auditor` · `deep-research`
-
-### Design & UI (8 skills)
+### Design & UI (8+ skills)
 `hallmark` (50+ themes) · `impeccable` (critique + audit) · `anatomy` (SVG/WebGL/3D) · `unslop` (anti-generic) · `ponytail` · `ui-canvas` · `frontend-patterns` · `frontend-slides`
 
-### Testing & Quality (6 skills)
-`benchmark-methodology` · `e2e-testing` · `tdd-workflow` · `test-collaboration` · `module-regression` · `ecc-contribution-review`
+### Testing & Quality (10+ skills)
+`benchmark-methodology` · `e2e-testing` · `tdd-workflow` · `test-collaboration` · `module-regression` · `ecc-contribution-review` · `ai-regression-testing`
 
-### Content & Marketing (6 skills)
-`article-writing` · `brand-discovery` · `brand-voice` · `content-engine` · `crosspost` · `competitive-report-structure`
+### Content & Marketing (10+ skills)
+`article-writing` · `brand-discovery` · `brand-voice` · `content-engine` · `crosspost` · `competitive-report-structure` · `competitive-platform-analysis` · `market-research` · `investor-materials` · `investor-outreach`
 
-### Security (2 skills)
-`security-audit-skill` (6-phase workflow) · `security-review`
+### Security (3+ skills)
+`security-audit-skill` (6-phase workflow) · `security-review` · `security-reviewer` agent
 
-### Backend & Architecture (6 skills)
-`api-design` · `backend-patterns` · `coding-standards` · `context-and-decisions` · `module-governance` · `bun-runtime`
+### Backend & Architecture (10+ skills)
+`api-design` · `backend-patterns` · `coding-standards` · `context-and-decisions` · `module-governance` · `bun-runtime` · `nextjs-turbopack`
 
-### Research & Strategy (5 skills)
-`competitive-platform-analysis` · `market-research` · `investor-materials` · `investor-outreach` · `strategic-compact`
-
-### Media & Audio (4 skills)
+### Media & Audio (4 tools)
 `claude-eyes` (video) · `voicestudio` (voice) · `earshot` (922 sounds) · `video-editing`
 
-### DevOps & Workflows (4 skills)
-`change-impact` · `dmux-workflows` · `plan-canvas` · `product-capability`
+### DevOps & Workflows (10+ skills)
+`change-impact` · `dmux-workflows` · `plan-canvas` · `product-capability` · `strategic-compact`
 
-### Documentation (3 skills)
-`docs-governance` · `documentation-lookup` · `ecc-conventions`
+### Documentation (5+ skills)
+`docs-governance` · `documentation-lookup` · `ecc-conventions` · `doc-updater` · `docs-lookup`
 
-### SEO (1 platform)
-`open-seo` (keyword research, site audit, competitor intel)
+### 3D & Visual (4 npm packages)
+`@react-three/fiber` · `liquid-glass-js` · `shadergradient` · `liquid-logo`
 
-### 3D & Visual (4 packages)
-`react-three-fiber` · `liquid-glass-js` · `shadergradient` · `liquid-logo`
+### TypeScript (5 categories from Matt Pocock)
+`engineering` · `productivity` · `misc` · `in-progress` · `deprecated`
 
 </details>
 
@@ -433,45 +515,43 @@ cd security-audit-skill/  # Security auditing
 claude-skills-collection/
 │
 ├── AI & Agents
-│   ├── sellbird/              17 sales skills, MCP server
-│   ├── ecc/                   48 skills, agent harness OS
+│   ├── ecc/                   328 skills, 72 agents, 99 commands
+│   ├── sellbird/              17 skills, 5 agents, MCP server
 │   ├── paperclip/             2 agents, AI dev platform
 │   └── open-generative-ai/    AI video generation
 │
 ├── Design & UI
 │   ├── hallmark/              50+ themes, design linting
-│   ├── impeccable/            Critique & audit system
+│   ├── impeccable/            5 agents, critique & audit
 │   ├── anatomy/               SVG, WebGL, 3D illustrations
 │   ├── skills/unslop/         Anti-generic design
 │   └── ponytail/              Creative workflows
 │
 ├── Developer Tools
-│   ├── mattpocock-skills/     TypeScript mastery
+│   ├── mattpocock-skills/     TypeScript mastery, 5 categories
 │   └── security-audit-skill/  6-phase security workflow
 │
 ├── Productivity & Business
-│   ├── appflowy/              Notion alternative
-│   ├── openproject/           Project management
-│   ├── cal.diy/               Scheduling infrastructure
-│   ├── chatwoot/              Customer engagement
-│   ├── cap/                   Screen recording
-│   └── openwhispr/            Private messaging
+│   ├── appflowy/              Notion alternative (4,597 files)
+│   ├── openproject/           Project management (27,658 files)
+│   ├── cal.diy/               Scheduling (7,712 files)
+│   ├── chatwoot/              Customer engagement (10,324 files)
+│   ├── cap/                   Screen recording (6,344 files)
+│   └── openwhispr/            Private messaging (4,835 files)
 │
 ├── SEO & Marketing
-│   └── open-seo/              Semrush/Ahrefs alternative
+│   └── open-seo/              Semrush/Ahrefs alternative (2,728 files)
 │
 ├── Audio & Media
 │   ├── claude-eyes/           Video perception for AI
-│   ├── voicestudio/           Voice synthesis
+│   ├── voicestudio/           Voice synthesis, 1 agent
 │   └── earshot/               922 sound designs
 │
-├── 3D & Visual (npm)
-│   ├── @react-three/fiber
-│   ├── liquid-glass-js
-│   ├── shadergradient
-│   └── liquid-logo
-│
-└── package.json
+└── 3D & Visual (npm)
+    ├── @react-three/fiber
+    ├── liquid-glass-js
+    ├── shadergradient
+    └── liquid-logo
 ```
 
 ---
