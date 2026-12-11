@@ -30,7 +30,7 @@
 
 <br/>
 
-**[Browse the Visual Showcase](https://claude.ai/artifact/JJ3A1Cus1GKkKTUgPgm57g)** — Interactive catalog with filters, agent lists, and project details
+**[🌐 Browse the Visual Showcase](https://jahidhasa007.github.io/claude-skills-collection/)** — Interactive catalog with filters, agent lists, and project details
 
 </div>
 

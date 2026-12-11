@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "docs/index.html"
+        ],
+        "createdAt": "2026-12-11T14:31:47.530Z",
+        "reason": "Intentional dark theme showcase page - glow is part of the hero design"
+      }
+    ]
+  }
+}
